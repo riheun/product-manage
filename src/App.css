@@ -1,0 +1,63 @@
+.app-wrap{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+  background-color: rgb(255, 224, 232);
+  min-height: 100vh;
+  font-family: "그리운 몽토리체", sans-serif;
+}
+
+h2{
+  font-family: '그리운 몽토리체';
+  color: rgb(40, 1, 33);
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.input-box{
+  display: flex;
+  gap: 10px;
+  margin-bottom: 40px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  
+}
+
+.input-box input{
+  font-family: '전남교육유나체 TTF';
+  font-size: 18px;
+  padding: 12px;
+  outline: none;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.input-box input:focus{
+  border-color: pink;
+}
+
+.input-box button{
+  padding: 10px 10px;
+  color: white;
+  background-color: rgb(255, 159, 175);
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100px;
+}
+
+.input-box button:hover{
+  background-color: rgb(255, 111, 135);
+}
+
+.product-board{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 800px;
+}
