@@ -2,62 +2,192 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 50px 20px;
-  background-color: rgb(255, 224, 232);
+  background-color: rgb(255, 235, 238);
   min-height: 100vh;
-  font-family: "그리운 몽토리체", sans-serif;
+  font-family: sans-serif;
 }
 
-h2{
-  font-family: '그리운 몽토리체';
-  color: rgb(40, 1, 33);
-  font-size: 28px;
-  margin-bottom: 30px;
+.app-header{
+  width: 100%;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-sizing: border-box;
+}
+
+.app-header h2{
+  color: rgb(47, 168, 255);
+  font-weight: 800;
+  margin: 0;
+}
+
+.auth-menu{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.welcome-msg{
+  font-weight: bold;
+  color: rgb(255, 126, 147);
+}
+
+.login-nav-btn{
+  background-color: rgb(255, 135, 155);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-nav-btn:hover{
+  background-color: rgb(255, 73, 103);
+}
+
+.logout-btn{
+  background-color: rgb(255, 135, 155);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.logout-btn:hover{
+  background-color: rgb(255, 73, 103);
+}
+
+.view-container{
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .input-box{
-  display: flex;
-  gap: 10px;
-  margin-bottom: 40px;
+  width: 100%;
   background-color: white;
   padding: 20px;
   border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
-  
+  margin-top: 30px;
+  margin-bottom: 30px;
+  display: flex;
+  gap: 10px;
+  box-sizing: border-box;
 }
 
-.input-box input{
-  font-family: '전남교육유나체 TTF';
-  font-size: 18px;
+.input-box input, .input-box select{
+  flex: 1;
   padding: 12px;
+  border: 1px solid pink;
   outline: none;
   border-radius: 6px;
-  border: 1px solid #ddd;
 }
 
-.input-box input:focus{
-  border-color: pink;
-}
-
-.input-box button{
-  padding: 10px 10px;
+.add-btn{
+  padding: 0 20px;
+  background-color: pink;
+  border: none;
   color: white;
-  background-color: rgb(255, 159, 175);
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-btn:hover{
+  background-color: rgb(255, 135, 155)
+}
+
+.todo-board{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-box{
+  width: 100%;
+  max-width: 400px;
+  background-color: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-box{
+  width: 100%;
+  background-color: rgb(255, 213, 220);
+  height: 50px;
+  border-radius: 30px;
+  margin-bottom: 25px;
+}
+
+.login-box button{
+  width: 50%;
+  height: 50px;
+  line-height: 50px;
+  text-align: center;
+  border-radius: 30px;
+  border: none;
+  background-color: rgb(255, 213, 220);
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  color: white;
+}
+
+.login-box .login-box-1-1{
+  background-color: rgb(255, 145, 164)
+}
+
+.login-box .login-box-2-1{
+  background-color: rgb(255, 145, 164)
+}
+
+.auth-box h3{
+  color: rgb(77, 77, 77);
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-box input{
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  margin-bottom: 10px;
+}
+
+.primary-btn{
+  padding: 12px;
+  background-color: rgb(255, 154, 188);
+  color: white;
   border: none;
   border-radius: 6px;
   font-weight: bold;
   cursor: pointer;
-  width: 100px;
+  margin-top: 10px;
+  margin-bottom: 15px;
 }
 
-.input-box button:hover{
-  background-color: rgb(255, 111, 135);
+.primary-btn:hover{
+  background-color: rgb(247, 114, 159);
 }
 
-.product-board{
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  width: 100%;
-  max-width: 800px;
+.text-btn{
+  background-color: none;
+  border: none;
+  color: #aeaeae;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: underline;
 }
